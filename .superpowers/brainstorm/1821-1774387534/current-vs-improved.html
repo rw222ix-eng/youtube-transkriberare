@@ -1,0 +1,128 @@
+<h2>YouTube Transcriber - Designriktning</h2>
+<p class="subtitle">Nuvarande UI vs föreslagen riktning. Klicka på den du föredrar.</p>
+
+<div class="cards">
+  <div class="card" data-choice="current" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="background:#1a1a2e; border-radius:8px; padding:16px; font-family:system-ui; color:#e0e0e0; font-size:11px;">
+        <div style="display:flex; align-items:baseline; margin-bottom:12px;">
+          <span style="font-size:18px; font-weight:bold;">YouTube Transcriber</span>
+          <span style="color:#888; margin-left:8px; font-size:9px;">yt-dlp + KB-Whisper + Qwen2.5</span>
+        </div>
+        <div style="display:flex; gap:4px; margin-bottom:12px;">
+          <div style="background:#2563eb; color:white; padding:4px 12px; border-radius:4px; font-size:9px;">Ladda ner &amp; Transkribera</div>
+          <div style="background:#333; color:#aaa; padding:4px 12px; border-radius:4px; font-size:9px;">Förhandsgranska &amp; Exportera</div>
+        </div>
+        <div style="background:#2a2a3e; border-radius:6px; padding:10px; margin-bottom:8px;">
+          <div style="color:#aaa; font-size:9px; margin-bottom:4px;">YouTube-länk eller lokala filer:</div>
+          <div style="background:#1a1a2e; border:1px solid #444; border-radius:4px; height:32px;"></div>
+          <div style="display:flex; gap:4px; margin-top:4px;">
+            <div style="margin-left:auto; background:#2563eb; color:white; padding:2px 8px; border-radius:3px; font-size:8px;">Välj filer</div>
+            <div style="background:#2563eb; color:white; padding:2px 8px; border-radius:3px; font-size:8px;">Klistra in</div>
+          </div>
+        </div>
+        <div style="background:#2a2a3e; border-radius:6px; padding:10px; margin-bottom:8px;">
+          <div style="display:flex; gap:8px; margin-bottom:6px;">
+            <div style="flex:1;"><div style="color:#aaa; font-size:8px;">Videokvalitet:</div><div style="background:#333; border-radius:3px; padding:3px 6px; font-size:8px; margin-top:2px;">Max kvalitet (8K/4K)</div></div>
+            <div style="flex:1;"><div style="color:#aaa; font-size:8px;">Whisper-beräkning:</div><div style="background:#333; border-radius:3px; padding:3px 6px; font-size:8px; margin-top:2px;">GPU Balanserad - 30x</div></div>
+          </div>
+          <div style="display:flex; gap:6px; margin-top:6px; font-size:8px;">
+            <span>☑ Transkribera till SRT</span>
+            <span>☐ Bädda in undertext</span>
+            <span>☑ AI-korrigering</span>
+          </div>
+        </div>
+        <div style="display:flex; gap:4px; margin-bottom:8px;">
+          <div style="flex:1; background:#1a7f37; color:white; text-align:center; padding:6px; border-radius:4px; font-size:10px; font-weight:bold;">Ladda ner &amp; transkribera</div>
+          <div style="background:#c93c37; color:white; padding:6px 12px; border-radius:4px; font-size:10px;">Stoppa</div>
+        </div>
+        <div style="background:#2a2a3e; border-radius:6px; padding:8px;">
+          <div style="color:#aaa; font-size:8px;">Logg:</div>
+          <div style="background:#1a1a2e; border-radius:3px; height:40px; font-family:monospace; font-size:7px; color:#666; padding:4px;">Redo.</div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Nuvarande design</h3>
+      <p>Allt synligt samtidigt, ihopklämt, generiska widgets, platt hierarki</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="improved" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="background:#0f0f14; border-radius:12px; padding:20px; font-family:'Inter',system-ui,-apple-system,sans-serif; color:#e8e8ed; font-size:11px;">
+        <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:20px;">
+          <span style="font-size:16px; font-weight:600; letter-spacing:-0.3px;">YouTube Transcriber</span>
+          <div style="display:flex; gap:6px;">
+            <div style="background:rgba(99,102,241,0.12); color:#818cf8; padding:4px 10px; border-radius:6px; font-size:9px; font-weight:500;">Transkribera</div>
+            <div style="background:rgba(255,255,255,0.04); color:#666; padding:4px 10px; border-radius:6px; font-size:9px;">Granska</div>
+          </div>
+        </div>
+        <div style="margin-bottom:16px;">
+          <div style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.06); border-radius:10px; padding:14px;">
+            <div style="color:#666; font-size:9px; margin-bottom:6px;">Klistra in YouTube-länk eller dra filer hit</div>
+            <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.08); border-radius:6px; height:28px; display:flex; align-items:center; padding:0 10px;">
+              <span style="color:#444; font-size:9px;">https://youtube.com/watch?v=...</span>
+            </div>
+            <div style="display:flex; gap:6px; margin-top:8px;">
+              <div style="background:rgba(255,255,255,0.06); color:#999; padding:4px 10px; border-radius:6px; font-size:8px;">📋 Klistra in</div>
+              <div style="background:rgba(255,255,255,0.06); color:#999; padding:4px 10px; border-radius:6px; font-size:8px;">📁 Välj filer</div>
+            </div>
+          </div>
+        </div>
+        <div style="margin-bottom:16px;">
+          <div style="display:flex; gap:8px;">
+            <div style="flex:1; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.06); border-radius:8px; padding:10px;">
+              <div style="color:#555; font-size:8px; text-transform:uppercase; letter-spacing:0.5px; margin-bottom:4px;">Kvalitet</div>
+              <div style="color:#c8c8d0; font-size:9px; font-weight:500;">Max (8K/4K)</div>
+            </div>
+            <div style="flex:1; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.06); border-radius:8px; padding:10px;">
+              <div style="color:#555; font-size:8px; text-transform:uppercase; letter-spacing:0.5px; margin-bottom:4px;">Beräkning</div>
+              <div style="color:#c8c8d0; font-size:9px; font-weight:500;">GPU · 30x realtid</div>
+            </div>
+            <div style="flex:1; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.06); border-radius:8px; padding:10px;">
+              <div style="color:#555; font-size:8px; text-transform:uppercase; letter-spacing:0.5px; margin-bottom:4px;">AI-korrigering</div>
+              <div style="display:flex; align-items:center; gap:4px;"><div style="width:6px; height:6px; background:#4ade80; border-radius:50%;"></div><span style="color:#c8c8d0; font-size:9px; font-weight:500;">Qwen 3.5</span></div>
+            </div>
+          </div>
+        </div>
+        <div style="background:linear-gradient(135deg,#6366f1,#818cf8); color:white; text-align:center; padding:12px; border-radius:10px; font-size:12px; font-weight:600; letter-spacing:-0.2px; margin-bottom:16px;">
+          Starta transkribering →
+        </div>
+        <div style="background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.04); border-radius:8px; padding:12px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+            <span style="color:#666; font-size:9px;">Redo att börja</span>
+            <span style="color:#444; font-size:8px;">Logg ▾</span>
+          </div>
+          <div style="background:rgba(99,102,241,0.2); height:2px; border-radius:1px; width:0%;"></div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Föreslagen riktning</h3>
+      <p>Mer luft, kortbaserade inställningar, subtila färger, dold komplexitet, modern känsla</p>
+    </div>
+  </div>
+</div>
+
+<div class="section" style="margin-top:24px;">
+  <h3>Nyckelskillnader</h3>
+  <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:12px;">
+    <div style="background:rgba(255,255,255,0.03); border-radius:8px; padding:14px;">
+      <div style="font-weight:600; margin-bottom:4px;">Färgpalett</div>
+      <p style="color:#999; font-size:13px;">Djupare mörker (#0f0f14), subtil indigo-accent istället för skrikig blå/grön/röd</p>
+    </div>
+    <div style="background:rgba(255,255,255,0.03); border-radius:8px; padding:14px;">
+      <div style="font-weight:600; margin-bottom:4px;">Layout</div>
+      <p style="color:#999; font-size:13px;">Kortbaserade sektioner med generös padding, tydlig gruppering</p>
+    </div>
+    <div style="background:rgba(255,255,255,0.03); border-radius:8px; padding:14px;">
+      <div style="font-weight:600; margin-bottom:4px;">Typografi</div>
+      <p style="color:#999; font-size:13px;">Konsekvent hierarki med uppercase-labels, medium-weight rubriker</p>
+    </div>
+    <div style="background:rgba(255,255,255,0.03); border-radius:8px; padding:14px;">
+      <div style="font-weight:600; margin-bottom:4px;">Komplexitet</div>
+      <p style="color:#999; font-size:13px;">Loggen gömd bakom toggle, checkboxar ersatta med smarta defaults</p>
+    </div>
+  </div>
+</div>

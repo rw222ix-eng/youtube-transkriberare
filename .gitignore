@@ -1,0 +1,8 @@
+venv
+__pycache__
+build
+dist
+*.spec
+mpv_temp
+.vercel
+libmpv-2.dll
